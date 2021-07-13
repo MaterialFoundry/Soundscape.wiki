@@ -8,16 +8,16 @@ At the top there are the following buttons and fields, from left to right:
    <li><b>Previous Soundscape</b>: Pressing this button will load the previous soundscape</li>
    <li><b>Next Soundscape</b>: Pressing this button will load the next soundscape</li>
    <li><b>Soundscape Name</b>: The name of this soundscape. This can be edited by typing in a new name</li>
-   <li><b>Soundscape Configuration</b>: Opens the soundscape configuration, where you can add, copy, delete, reorder, import and export soundscapes</li>
-   <li><b>Open/Close Soundboard</b>: Pressing this will expand the mixer to include a soundboard. More on that below</li>
+   <li><b>Configuration</b>: Opens the <a href="https://github.com/CDeenen/Soundscape/wiki/Configuration-Screen">Configuration</a> screen, where you can add, copy, delete, reorder, import and export soundscapes</li>
+   <li><b>Open/Close Soundboard</b>: Pressing this will expand the mixer to include a <a href="https://github.com/CDeenen/Soundscape/wiki/Soundboard">soundboard</a>.</li>
 </ul>
 
 The center of the mixer is divided into 9 columns, where the right-most column controls the master volume, and the other columns control a channel. Each channel can play back a single audio track, so in total you can have 8 audio tracks playing.<br>
 For each of these channels, there are various buttons and sliders. From the top to the bottom:
 <ul>
-   <li><b>Sound Configuration</b>: Pressing this button opens the sound configuration, where you can select the audio file and set timing options, see below.</li>
+   <li><b>Sound Configuration</b>: Pressing this button opens the <a href="https://github.com/CDeenen/Soundscape/wiki/Mixer#sound-configuration">sound configuration</a>, where you can select the audio file and set timing options, see below.</li>
    <li><b>Pan</b>: A horizontal slider that can be used to pan the sound to the right or the left. There is a center 'indent', so you can easily find the center. For fine-tuning, the scroll wheel can be used.</li>
-   <li><b>Fx</b>: Pressing this buttons opens the effects configuration, where you can configure an equalizer, the playback speed, and a delay.</li>
+   <li><b>Fx</b>: Pressing this buttons opens the <a href="https://github.com/CDeenen/Soundscape/wiki/Effects">effects configuration</a>, where you can configure an equalizer, the playback speed, and a delay.</li>
    <li><b>Mute</b>: Mutes the channel</li>
    <li><b>Solo</b>: Solos the channel (mutes all channels that are not solo'd)</li>
    <li><b>Link</b>: All channels with link enabled, will link their volumes together. So you can move multiple volume sliders at once. Relative volumes are maintained.</li>
