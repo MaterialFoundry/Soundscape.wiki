@@ -1,4 +1,3 @@
-<h1>Mixer</h1>
 <img src="https://github.com/CDeenen/Soundscape/blob/master/img/Mixer.png" align="right" HSPACE="5" width="350">
 
 The mixer is the main screen of Soundscape. You can use it to play and stop soundscapes and soundboard sounds, and mix the various tracks down.<br>
