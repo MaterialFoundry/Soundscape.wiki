@@ -28,6 +28,8 @@ For each of these channels, there are various buttons and sliders. From the top 
 
 At the bottom there's a big start/stop button, which will start or stop all sounds at the same time.<br>
 <br>
+Besides setting the sounds to play using the Sound Configuration button, you can also drag and drop playlists or playlist sounds from the sidebar, or using the Sound Importer found in the configuration screen (cog button at the top).<br>
+<br>
 All the channel volume controls work independently (if 'Link' is not enabled). The volume is relative to the master volume, which is controlled by the right-most slider. So changing the master volume will change the volume of all sounds. The master volume can be set for each soundscape individually. Under the global volume controls (in the sidebar under the 'Audio Playlists' tab) there's a 'Soundscape' slider that will control the volume of everything. It is independent of the channel or master volumes of the soundscapes, and each user can set it to their preference.<br>
 
 <h2>Sound Configuration</h2>
