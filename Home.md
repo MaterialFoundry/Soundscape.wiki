@@ -16,7 +16,7 @@ This wiki has the following pages:
 <h1>Getting Started</h1>
 You can open the Soundscape mixer by navigating to the 'Audio Playlists' sidebar tab, and pressing the 'Soundscape' button.<br>
 <br>
-To get you started, in the module's directory, there's an example file that can be <a href="https://github.com/CDeenen/Soundscape/wiki/Configuration-Screen">imported</a>. Alternatively, you can grab it from <a href="https://raw.githubusercontent.com/CDeenen/Soundscape/master/default.soundscapeData">here</a> to import it (right-click the link and select 'save link as').<br>
+To get you started, in the module's directory, there's an example file ('default.soundscapeData') that can be <a href="https://github.com/CDeenen/Soundscape/wiki/Configuration-Screen">imported</a>. Alternatively, you can grab it from <a href="https://raw.githubusercontent.com/CDeenen/Soundscape/master/default.soundscapeData">here</a> to import it (right-click the link and select 'save link as').<br>
 It contains 2 soundscapes, and requires 3 content modules to be installed:
 <ul>
 <li><a href="https://foundryvtt.com/packages/soundfxlibrary">SoundFx Library</a></li> 
