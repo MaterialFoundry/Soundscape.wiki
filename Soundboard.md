@@ -8,7 +8,9 @@ The volume for each sound is set in the configuration, while the volume slider a
 You can stop all currently playing sounds by pressing the 'Stop All' button.<br>
 <br>
 By dragging an existing sound onto another button, the sound and all its settings will be moved to the new button. If the new button already contained a sound, the sounds will be swapped. If Ctrl is pressed during the start of the movement, the sound will be copied to the new button.<br>
-You can delete sounds by dragging them onto the trash icon at the top-right.
+You can delete sounds by dragging them onto the trash icon at the top-right.<br>
+<br>
+Besides setting the sounds to play using the Sound Configuration button, you can also drag and drop playlists or playlist sounds from the sidebar, or using the Sound Importer found in the configuration screen (cog button at the top).<br>
 
 <BR CLEAR="right" />
 
