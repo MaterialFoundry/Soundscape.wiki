@@ -11,6 +11,7 @@ This wiki has the following pages:
 <li><a href="https://github.com/CDeenen/Soundscape/wiki/Effects">Effects</a></li>
 <li><a href="https://github.com/CDeenen/Soundscape/wiki/Configuration-Screen">Configuration</a></li>
 <li><a href="https://github.com/CDeenen/Soundscape/wiki/Audio-Processing-Paths">Audio Processing Paths</a></li>
+<li><a href="https://github.com/CDeenen/Soundscape/wiki/API">API</a></li>
 </ul>
 
 <h1>Getting Started</h1>
